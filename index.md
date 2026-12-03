@@ -18,9 +18,8 @@ I'll be using this blog to share updates on whatever fun projects I'm working on
 </ul>
 
 ### Recent Finds
-* My favorite mod for Morrowind, [Tamriel Rebuilt](https://www.tamriel-rebuilt.org/), just released a major update, bringing a huge amount of new content to my favorite RPG. Check it out!
+* As of writing, it's time for [Advent of Code 2026](https://adventofcode.com/)! I am putting my solutions in a [GitHub repository](https://github.com/nickplaysjazz/advent-of-code-2026). I'm hoping to get all stars this year. 
 * I'm learning about OpenGL for an in-progress project. I'm getting a lot out of [LearnOpenGL](https://learnopengl.com/Introduction) right now. 
-* This fantastic [yeast bread recipe](https://sallysbakingaddiction.com/homemade-artisan-bread/) is my favorite bread to bake lately.
 
 <div class="site-footer" style="text-align: center; margin-bottom: 1rem;">
 This website is a member of the Combo Crew webring. Visit other members:
